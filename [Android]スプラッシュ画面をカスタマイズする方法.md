@@ -16,7 +16,7 @@ $ cordova plugin add cordova-plugin-splashscreen
 </widget>
 ```
 
-これでデフォルトの画像が表示されるはず。
+これでデフォルトの画像(www/img/logo.png)が表示されるはず。
 
 ### 任意のスプラッシュ画像を表示させる方法
 
