@@ -1,2 +1,2 @@
 - <a href="https://github.com/shotana/cordova-change-splash-screen-sample/wiki/%5BAndroid%5D%E3%82%B9%E3%83%97%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E7%94%BB%E9%9D%A2%E3%82%92%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95">[Android]スプラッシュ画面をカスタマイズする方法</a>
-- <a href="">[iOS]スプラッシュ画面をカスタマイズする方法</a>
+- <a href="https://github.com/shotana/cordova-change-splash-screen-sample/wiki/%5BiOS%5D%E3%82%B9%E3%83%97%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E7%94%BB%E9%9D%A2%E3%82%92%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95">[iOS]スプラッシュ画面をカスタマイズする方法</a>
