@@ -39,3 +39,18 @@ $ cordova plugin add cordova-plugin-splashscreen
 +    <splash src="./www/img/splash-image-port-xhdpi.png" density="port-xhdpi"/>
 +</platform>
 ```
+
+### スプラッシュ画面を表示する時間を設定する
+
+## config.xmlを編集
+
+以下の形で、ミリ秒で指定する。デフォルト値は3000。(3秒)
+
+```xml
+<preference name="SplashScreenDelay" value="1000" /> <!-- 1秒 -->
+```
+
+その他の設定については、READMEを参照。 -> ```/path/to/cordova-project/plugins/cordova-plugin-splashscreen/doc/ja```/README.md
+
+
+もしくは、https://github.com/apache/cordova-plugin-splashscreen
